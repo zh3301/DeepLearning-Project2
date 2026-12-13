@@ -1,0 +1,1 @@
+python project2_optimize_v2.py predict --adapter optimize_v2/exp11_grpo/adapter --data test.csv --output optimize_v2/submission_final.csv

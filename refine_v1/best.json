@@ -1,0 +1,14 @@
+{
+  "experiment": "Exp7 SFT + GRPO",
+  "adapter": "refine_v1/grpo/adapter",
+  "prompt": "examples",
+  "validation_file": "refine_v1/grpo_validation.csv",
+  "eligible_for_submission": true,
+  "overall": 0.57,
+  "easy": 1.0,
+  "medium": 0.61,
+  "hard": 0.1,
+  "invalid": 0,
+  "training_seconds": 298.73393222699997,
+  "trainable_parameters": 946176
+}

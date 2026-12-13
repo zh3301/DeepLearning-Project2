@@ -1,0 +1,14 @@
+{
+  "experiment": "exp15_grpo",
+  "adapter": "optimize_v3/exp15_grpo/adapter",
+  "validation_file": "optimize_v3/exp15_grpo_validation.csv",
+  "prompt": "scratchpad",
+  "eligible_for_submission": true,
+  "overall": 0.9933333333333333,
+  "easy": 1.0,
+  "medium": 0.99,
+  "hard": 0.99,
+  "invalid": 0,
+  "training_seconds": 132.97061463799992,
+  "trainable_parameters": 946176
+}

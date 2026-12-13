@@ -1,0 +1,68 @@
+[
+  {
+    "experiment": "Exp4 original",
+    "adapter": "exp4/adapter",
+    "prompt": "original",
+    "validation_file": "exp4_validation.csv",
+    "eligible_for_submission": true,
+    "overall": 0.5266666666666666,
+    "easy": 0.99,
+    "medium": 0.54,
+    "hard": 0.05,
+    "invalid": 0,
+    "training_seconds": 1331.031893205,
+    "trainable_parameters": 540672
+  },
+  {
+    "experiment": "Exp5 prompt steps",
+    "adapter": "exp4/adapter",
+    "prompt": "steps",
+    "validation_file": "refine_v1/exp4_steps_validation.csv",
+    "eligible_for_submission": true,
+    "overall": 0.47,
+    "easy": 0.93,
+    "medium": 0.48,
+    "hard": 0.0,
+    "invalid": 0
+  },
+  {
+    "experiment": "Exp5 prompt examples",
+    "adapter": "exp4/adapter",
+    "prompt": "examples",
+    "validation_file": "refine_v1/exp4_examples_validation.csv",
+    "eligible_for_submission": true,
+    "overall": 0.4766666666666667,
+    "easy": 0.92,
+    "medium": 0.49,
+    "hard": 0.02,
+    "invalid": 25
+  },
+  {
+    "experiment": "Exp6 SFT only",
+    "adapter": "refine_v1/sft/adapter",
+    "prompt": "examples",
+    "validation_file": "refine_v1/sft_validation.csv",
+    "eligible_for_submission": false,
+    "overall": 0.61,
+    "easy": 1.0,
+    "medium": 0.71,
+    "hard": 0.12,
+    "invalid": 0,
+    "training_seconds": 388.6271720949999,
+    "trainable_parameters": 946176
+  },
+  {
+    "experiment": "Exp7 SFT + GRPO",
+    "adapter": "refine_v1/grpo/adapter",
+    "prompt": "examples",
+    "validation_file": "refine_v1/grpo_validation.csv",
+    "eligible_for_submission": true,
+    "overall": 0.57,
+    "easy": 1.0,
+    "medium": 0.61,
+    "hard": 0.1,
+    "invalid": 0,
+    "training_seconds": 298.73393222699997,
+    "trainable_parameters": 946176
+  }
+]

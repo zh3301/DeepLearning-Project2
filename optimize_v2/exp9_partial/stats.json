@@ -1,0 +1,24 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 65.62400284999995,
+  "peak_allocated_gib": 1.0515155792236328,
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "method": "GRPO",
+  "initial_adapter": "refine_v1/sft/adapter",
+  "steps": 40,
+  "lr": 1e-05,
+  "group_size": 8,
+  "temperature": 1.0,
+  "beta": 0.01,
+  "prompt": "examples",
+  "reward": "graded",
+  "training_rows": 2000,
+  "sampling": {
+    "easy": 200,
+    "medium": 600,
+    "hard": 1200
+  },
+  "max_completion_length": 128,
+  "training_seed": 42
+}

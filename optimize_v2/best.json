@@ -1,0 +1,14 @@
+{
+  "experiment": "exp11_grpo",
+  "adapter": "optimize_v2/exp11_grpo/adapter",
+  "validation_file": "optimize_v2/exp11_grpo_validation.csv",
+  "prompt": "examples",
+  "eligible_for_submission": true,
+  "overall": 0.63,
+  "easy": 1.0,
+  "medium": 0.72,
+  "hard": 0.17,
+  "invalid": 0,
+  "training_seconds": 77.79696135500001,
+  "trainable_parameters": 946176
+}

@@ -1,0 +1,20 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 235.84034531600003,
+  "peak_allocated_gib": 1.9077048301696777,
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "method": "continued SFT",
+  "initial_adapter": "refine_v1/sft/adapter",
+  "epochs": 1,
+  "lr": 0.0001,
+  "prompt": "examples",
+  "training_rows": 2100,
+  "unique_rows": 1500,
+  "sampling": {
+    "easy": 300,
+    "medium": 600,
+    "hard": 1200
+  },
+  "targets": "provided final answers only"
+}

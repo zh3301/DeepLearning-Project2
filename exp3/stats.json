@@ -1,0 +1,8 @@
+{
+  "trainable_parameters": 540672,
+  "seconds": 220.6905962300002,
+  "peak_allocated_gib": 1.0817208290100098,
+  "gpu": "Tesla T4",
+  "steps": 150,
+  "seed": 42
+}

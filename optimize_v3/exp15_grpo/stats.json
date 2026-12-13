@@ -1,0 +1,19 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 132.97061463799992,
+  "peak_allocated_gib": 1.1813936233520508,
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "method": "scratchpad GRPO",
+  "initial_adapter": "optimize_v3/exp12_scratchpad/adapter",
+  "steps": 40,
+  "lr": 5e-06,
+  "group_size": 4,
+  "temperature": 0.9,
+  "beta": 0.01,
+  "prompt": "scratchpad",
+  "reward": "starter exact-match reward",
+  "training_rows": 2100,
+  "max_completion_length": 128,
+  "training_seed": 47
+}

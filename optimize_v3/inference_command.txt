@@ -1,0 +1,1 @@
+python project2_predict_v3.py --adapter optimize_v3/exp15_grpo/adapter --style scratchpad --data test.csv --output optimize_v3/submission_final.csv

@@ -1,0 +1,1 @@
+python project2_refine.py predict --adapter refine_v1/grpo/adapter --style examples --data test.csv --output refine_v1/submission_refined.csv

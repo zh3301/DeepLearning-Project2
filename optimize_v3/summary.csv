@@ -1,0 +1,5 @@
+experiment,overall,easy,medium,hard,invalid,eligible_for_submission,training_seconds,trainable_parameters,adapter,prompt,validation_file
+Exp11 previous GRPO,0.63,1.0,0.72,0.17,0,True,77.79696135500001,946176,optimize_v2/exp11_grpo/adapter,examples,optimize_v2/exp11_grpo_validation.csv
+exp12_scratchpad,0.9933333333333333,1.0,0.99,0.99,0,False,566.349300566,946176,optimize_v3/exp12_scratchpad/adapter,scratchpad,optimize_v3/exp12_scratchpad_validation.csv
+exp13_scratchpad,0.9933333333333333,1.0,1.0,0.98,0,False,575.5492330289999,946176,optimize_v3/exp13_scratchpad/adapter,scratchpad,optimize_v3/exp13_scratchpad_validation.csv
+exp15_grpo,0.9933333333333333,1.0,0.99,0.99,0,True,132.97061463799992,946176,optimize_v3/exp15_grpo/adapter,scratchpad,optimize_v3/exp15_grpo_validation.csv

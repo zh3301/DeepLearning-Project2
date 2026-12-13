@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "Exp11 previous GRPO",
+    "adapter": "optimize_v2/exp11_grpo/adapter",
+    "validation_file": "optimize_v2/exp11_grpo_validation.csv",
+    "prompt": "examples",
+    "eligible_for_submission": true,
+    "overall": 0.63,
+    "easy": 1.0,
+    "medium": 0.72,
+    "hard": 0.17,
+    "invalid": 0,
+    "training_seconds": 77.79696135500001,
+    "trainable_parameters": 946176
+  },
+  {
+    "experiment": "exp12_scratchpad",
+    "adapter": "optimize_v3/exp12_scratchpad/adapter",
+    "validation_file": "optimize_v3/exp12_scratchpad_validation.csv",
+    "prompt": "scratchpad",
+    "eligible_for_submission": false,
+    "overall": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.99,
+    "invalid": 0,
+    "training_seconds": 566.349300566,
+    "trainable_parameters": 946176
+  },
+  {
+    "experiment": "exp13_scratchpad",
+    "adapter": "optimize_v3/exp13_scratchpad/adapter",
+    "validation_file": "optimize_v3/exp13_scratchpad_validation.csv",
+    "prompt": "scratchpad",
+    "eligible_for_submission": false,
+    "overall": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.98,
+    "invalid": 0,
+    "training_seconds": 575.5492330289999,
+    "trainable_parameters": 946176
+  },
+  {
+    "experiment": "exp15_grpo",
+    "adapter": "optimize_v3/exp15_grpo/adapter",
+    "validation_file": "optimize_v3/exp15_grpo_validation.csv",
+    "prompt": "scratchpad",
+    "eligible_for_submission": true,
+    "overall": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.99,
+    "invalid": 0,
+    "training_seconds": 132.97061463799992,
+    "trainable_parameters": 946176
+  }
+]

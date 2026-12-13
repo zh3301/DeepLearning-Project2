@@ -1,0 +1,16 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 566.349300566,
+  "peak_allocated_gib": 1.5710735321044922,
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "method": "scratchpad SFT",
+  "initial_adapter": "optimize_v2/exp10_sft/adapter",
+  "epochs": 2,
+  "lr": 0.0002,
+  "prompt": "scratchpad",
+  "training_rows": 2700,
+  "unique_rows": 1800,
+  "training_seed": 44,
+  "targets": "deterministic intermediate steps derived only from supplied training questions; verified against supplied answers"
+}

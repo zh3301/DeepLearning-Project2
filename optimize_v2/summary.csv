@@ -1,0 +1,7 @@
+experiment,adapter,validation_file,prompt,eligible_for_submission,overall,easy,medium,hard,invalid,training_seconds,trainable_parameters
+Exp6 SFT only,refine_v1/sft/adapter,refine_v1/sft_validation.csv,examples,False,0.61,1.0,0.71,0.12,0,388.6271720949999,946176
+Exp7 SFT + GRPO,refine_v1/grpo/adapter,refine_v1/grpo_validation.csv,examples,True,0.57,1.0,0.61,0.1,0,298.73393222699997,946176
+exp8_gentle,optimize_v2/exp8_gentle/adapter,optimize_v2/exp8_gentle_validation.csv,examples,True,0.62,1.0,0.73,0.13,0,67.99472172399999,946176
+exp9_partial,optimize_v2/exp9_partial/adapter,optimize_v2/exp9_partial_validation.csv,examples,True,0.6133333333333333,1.0,0.72,0.12,0,65.62400284999995,946176
+exp10_sft,optimize_v2/exp10_sft/adapter,optimize_v2/exp10_sft_validation.csv,examples,False,0.6266666666666667,1.0,0.71,0.17,0,235.84034531600003,946176
+exp11_grpo,optimize_v2/exp11_grpo/adapter,optimize_v2/exp11_grpo_validation.csv,examples,True,0.63,1.0,0.72,0.17,0,77.79696135500001,946176
